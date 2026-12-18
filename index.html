@@ -4,6 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Divas Kumar Sahu | Flutter Developer</title>
+  <meta name="description" content="Divas Kumar Sahu, Flutter developer with 3+ years shipping production Android and iOS apps: Aruva, Aruva Partner, Amarkosh Dictionary, Amarkosh Learn and Tabibak." />
+  <meta name="author" content="Divas Kumar Sahu" />
+  <meta property="og:title" content="Divas Kumar Sahu | Flutter Developer" />
+  <meta property="og:description" content="Flutter developer with 3+ years shipping production Android and iOS apps on Google Play and the App Store." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://divassahu.github.io/" />
+  <meta property="og:image" content="https://divassahu.github.io/divaspp.img-removebg-preview.JPEG.jpeg" />
+  <meta name="theme-color" content="#0b0f1a" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f1a'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='800' font-size='28' fill='%2344b8f3'%3EDS%3C/text%3E%3C/svg%3E" />
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -217,7 +226,8 @@
     }
 
     /* ── PROJECTS ── */
-    #work { background: var(--surface); }
+    #work { background: var(--bg); }
+    #git { background: var(--surface); }
     .projects-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(460px, 1fr)); gap: 28px; }
     .project-card {
       background: var(--card); border: 1px solid var(--border);
@@ -266,6 +276,75 @@
     }
     .proj-link.gh:hover { border-color: var(--accent); color: var(--accent); }
 
+    .proj-link.store {
+      border: 1px solid rgba(100,255,218,0.35); color: var(--accent2);
+    }
+    .proj-link.store:hover { background: rgba(100,255,218,0.08); }
+    .project-links { flex-wrap: wrap; }
+    .project-art {
+      position: relative; width: 100%; height: 100%;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+      overflow: hidden;
+    }
+    .project-art::before {
+      content: ''; position: absolute; inset: 0;
+      background-image: radial-gradient(rgba(255,255,255,0.07) 1px, transparent 1px);
+      background-size: 18px 18px;
+    }
+    .project-art .art-icon {
+      position: relative; width: 84px; height: 84px; border-radius: 22px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 2.6rem; background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.35);
+    }
+    .project-art .art-name {
+      position: relative; font-family: 'Syne', sans-serif; font-weight: 800;
+      font-size: 1.3rem; letter-spacing: -0.5px; color: var(--white);
+    }
+    .project-art .art-sub { position: relative; font-size: 0.78rem; color: rgba(255,255,255,0.7); letter-spacing: 1px; text-transform: uppercase; }
+    .art-aruva { background: linear-gradient(135deg, #3b1d5e 0%, #7a2e8f 55%, #e0567a 100%); }
+    .art-partner { background: linear-gradient(135deg, #1d2a5e 0%, #2e5b8f 55%, #44b8f3 100%); }
+    .art-tabibak { background: linear-gradient(135deg, #0d3b3a 0%, #138a7a 55%, #64ffda 100%); }
+
+    .art-amarkosh { background: linear-gradient(135deg, #3a1d0d 0%, #8f4a1e 55%, #f3a344 100%); }
+    .art-learn { background: linear-gradient(135deg, #0d1f3b 0%, #1e5a8f 55%, #6fd0ff 100%); }
+    .project-art .art-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2; }
+
+    /* ── EXPERIENCE ── */
+    .timeline { position: relative; max-width: 860px; }
+    .timeline::before {
+      content: ''; position: absolute; left: 7px; top: 6px; bottom: 6px;
+      width: 2px; background: linear-gradient(var(--accent), var(--accent2), transparent);
+    }
+    .tl-item { position: relative; padding-left: 40px; margin-bottom: 40px; }
+    .tl-item:last-child { margin-bottom: 0; }
+    .tl-dot {
+      position: absolute; left: 0; top: 6px; width: 16px; height: 16px; border-radius: 50%;
+      background: var(--bg); border: 3px solid var(--accent);
+    }
+    .tl-item.current .tl-dot { border-color: var(--accent2); box-shadow: 0 0 0 4px rgba(100,255,218,0.15); }
+    .tl-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px 28px;
+      transition: border-color 0.25s;
+    }
+    .tl-card:hover { border-color: var(--accent); }
+    .tl-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 4px; }
+    .tl-role { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1.1rem; }
+    .tl-date { font-size: 0.82rem; color: var(--accent2); white-space: nowrap; }
+    .tl-company { color: var(--accent); font-size: 0.9rem; margin-bottom: 14px; }
+    .tl-card ul { list-style: none; }
+    .tl-card li { position: relative; padding-left: 18px; color: var(--muted); font-size: 0.92rem; line-height: 1.7; margin-bottom: 6px; }
+    .tl-card li::before { content: '▹'; position: absolute; left: 0; color: var(--accent); }
+
+    /* ── MOBILE MENU ── */
+    .nav-links .mobile-only { display: none; }
+    @media (max-width: 900px) { .nav-links .mobile-only { display: block; } }
+    .nav-toggle {
+      display: none; background: none; border: 1px solid var(--border); border-radius: 6px;
+      color: var(--text); font-size: 1.2rem; width: 40px; height: 36px; cursor: pointer;
+    }
+
     /* ── GITHUB ── */
     #git { text-align: center; }
     .github-card {
@@ -282,7 +361,7 @@
     .github-link:hover { gap: 14px; }
 
     /* ── CONTACT ── */
-    #contact { background: var(--surface); text-align: center; }
+    #contact { background: var(--bg); text-align: center; }
     .contact-inner { max-width: 580px; margin: 0 auto; }
     .contact-inner .section-sub { margin: 0 auto 40px; }
     .contact-links { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 40px; }
@@ -314,7 +393,16 @@
     /* ── RESPONSIVE ── */
     @media (max-width: 900px) {
       nav { padding: 16px 24px; }
-      .nav-links { display: none; }
+      .nav-links {
+        display: none; position: absolute; top: 100%; left: 0; right: 0;
+        flex-direction: column; gap: 0; background: rgba(11,15,26,0.97);
+        border-bottom: 1px solid var(--border);
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { display: block; padding: 14px 24px; }
+      .nav-toggle { display: block; }
+      .nav-resume { display: none; }
+      .hero-stats { flex-wrap: wrap; }
       section { padding: 72px 24px; }
       #home { padding: 100px 24px 60px; }
       .about-grid { grid-template-columns: 1fr; }
@@ -328,15 +416,18 @@
 <!-- NAV -->
 <nav>
   <div class="nav-logo">DS</div>
-  <ul class="nav-links">
+  <ul class="nav-links" id="navLinks">
     <li><a href="#home">Home</a></li>
     <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#work">Work</a></li>
     <li><a href="#git">GitHub</a></li>
     <li><a href="#contact">Contact</a></li>
+    <li class="mobile-only"><a href="https://drive.google.com/file/d/1swxGc1-qoL48ujrsU6JLSSOFX5s2l7rQ/view?usp=sharing" target="_blank" rel="noopener">Resume ↗</a></li>
   </ul>
-  <a class="nav-resume" href="https://drive.google.com/file/d/1mMA4oxkivdjKnBFYn1-Pb0F5yaiWt_1R/view?usp=sharing" target="_blank">Resume ↗</a>
+  <a class="nav-resume" href="https://drive.google.com/file/d/1swxGc1-qoL48ujrsU6JLSSOFX5s2l7rQ/view?usp=sharing" target="_blank" rel="noopener">Resume ↗</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
 </nav>
 
 <!-- HERO -->
@@ -352,7 +443,7 @@
       <span class="typewriter" id="typewriter">Flutter Developer</span>
     </p>
     <p class="hero-desc">
-      Building production-ready mobile apps with Flutter &amp; Dart. 2.5+ years of experience shipping apps used by thousands of users across India.
+      Building production-ready Android &amp; iOS apps with Flutter &amp; Dart. 3+ years shipping apps across live entertainment, EdTech and healthcare, now on Google Play and the App Store.
     </p>
     <div class="hero-cta">
       <a class="btn-primary" href="#work">View My Work</a>
@@ -360,20 +451,20 @@
     </div>
     <div class="hero-stats">
       <div class="stat-item">
-        <div class="stat-num">2.5+</div>
+        <div class="stat-num">3+</div>
         <div class="stat-label">Years Experience</div>
       </div>
       <div class="stat-item">
-        <div class="stat-num">50K+</div>
-        <div class="stat-label">App Downloads</div>
+        <div class="stat-num">5</div>
+        <div class="stat-label">Apps in Production</div>
       </div>
       <div class="stat-item">
-        <div class="stat-num">2</div>
-        <div class="stat-label">Live Play Store Apps</div>
+        <div class="stat-num">10K+</div>
+        <div class="stat-label">Amarkosh Installs</div>
       </div>
       <div class="stat-item">
-        <div class="stat-num">10+</div>
-        <div class="stat-label">Languages Supported</div>
+        <div class="stat-num">4.8★</div>
+        <div class="stat-label">Play Store Rating</div>
       </div>
     </div>
   </div>
@@ -386,39 +477,104 @@
   <div class="divider"></div>
   <div class="about-grid">
     <div class="about-photo-wrap fade-in">
-      <img class="about-photo" src="https://divassahu.github.io/divaspp.img-removebg-preview.JPEG" alt="Divas Kumar Sahu" />
+      <img class="about-photo" src="divaspp.img-removebg-preview.JPEG.jpeg" alt="Divas Kumar Sahu" />
       <div class="about-photo-frame"></div>
       <div class="about-photo-frame2"></div>
     </div>
     <div class="about-text fade-in">
       <p>
-        I'm a Flutter Developer based in Pune, Maharashtra with 2.5+ years of professional experience building cross-platform mobile apps. I specialize in creating clean, scalable, and performant apps using Flutter and Dart.
+        I'm a Flutter Developer based in Noida, India with 3+ years of professional experience building and releasing cross-platform Android and iOS apps. I care about clean architecture, smooth UI and getting builds through to the stores.
       </p>
       <p>
-        At Amarkosh Linguistics, I led the end-to-end development of two Play Store apps — a dictionary app with 50K+ downloads and a language-learning platform — both supporting 10+ Indian languages.
+        At <strong>Dextrous Infosolutions</strong> I build and ship the <strong>Aruva</strong> consumer and partner apps, an artist, venue and event booking marketplace live on Google Play and the App Store.
       </p>
       <p>
-        I work with state management solutions like BLoC and Provider, integrate REST APIs using Dio, manage local databases with Floor/Hive, and actively use AI tools like GitHub Copilot and Claude to accelerate development.
+        Before that, I was the sole mobile engineer at <strong>Amarkosh Linguistics</strong>, where I designed, built and released the Amarkosh Dictionary (10K+ installs, 4.8★, 300K+ words), the Amarkosh language-learning app and the Tabibak home-healthcare app.
       </p>
       <p>
-        I'm an immediate joiner, actively looking for Flutter roles — especially in gaming, edtech, or product-focused companies.
+        I work with GetX and BLoC on Clean Architecture, integrate REST APIs with Dio, use Firebase (Auth, Firestore, FCM), and persist data with Hive and SQLite. I'm an immediate joiner, open to Noida, NCR, remote or relocation.
       </p>
       <div class="about-chips">
         <span class="chip">Flutter</span>
         <span class="chip">Dart</span>
+        <span class="chip">GetX</span>
         <span class="chip">BLoC</span>
-        <span class="chip">REST APIs</span>
+        <span class="chip">Clean Architecture</span>
         <span class="chip">Firebase</span>
-        <span class="chip">Floor DB</span>
-        <span class="chip">Git</span>
-        <span class="chip">Pune, India</span>
+        <span class="chip">Android &amp; iOS</span>
+        <span class="chip">Noida, India</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <p class="section-tag">Experience</p>
+  <h2 class="section-title">Where I've Worked</h2>
+  <div class="divider"></div>
+  <div class="timeline">
+    <div class="tl-item current fade-in">
+      <div class="tl-dot"></div>
+      <div class="tl-card">
+        <div class="tl-head">
+          <span class="tl-role">Flutter Developer</span>
+          <span class="tl-date">May 2026 – Present</span>
+        </div>
+        <div class="tl-company">Dextrous Infosolutions Pvt. Ltd. · Noida</div>
+        <ul>
+          <li>Develop and maintain the Aruva consumer and partner apps in Flutter for Android and iOS: artist and venue booking, profiles, event discovery and partner scheduling.</li>
+          <li>Implement features with GetX and BLoC on Clean Architecture; integrate REST APIs and third-party services; ship releases to Google Play and the App Store.</li>
+          <li>Work with product, design and backend teams to deliver marketplace features to production on schedule.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tl-item fade-in">
+      <div class="tl-dot"></div>
+      <div class="tl-card">
+        <div class="tl-head">
+          <span class="tl-role">Software Developer</span>
+          <span class="tl-date">Mar 2023 – May 2026</span>
+        </div>
+        <div class="tl-company">Amarkosh Linguistics Pvt. Ltd. · Ghaziabad</div>
+        <ul>
+          <li>Sole mobile engineer: designed, built and released Flutter apps for dictionary, language learning and home healthcare (Tabibak).</li>
+          <li>Integrated REST APIs and Firebase (Authentication, Firestore, Cloud Messaging); local storage with Hive and SQLite; multi-language Indian UI.</li>
+          <li>Owned Git workflow, performance profiling and Google Play releases end to end.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tl-item fade-in">
+      <div class="tl-dot"></div>
+      <div class="tl-card">
+        <div class="tl-head">
+          <span class="tl-role">App Development Program</span>
+          <span class="tl-date">Mar 2022 – Feb 2023</span>
+        </div>
+        <div class="tl-company">Masai School · Bengaluru</div>
+        <ul>
+          <li>Full-time, project-based training in software and app development. B.Tech from Prabhat Engineering College, Kanpur.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tl-item fade-in">
+      <div class="tl-dot"></div>
+      <div class="tl-card">
+        <div class="tl-head">
+          <span class="tl-role">Instructor &amp; Business Owner</span>
+          <span class="tl-date">2015 – 2021</span>
+        </div>
+        <div class="tl-company">Scholar Classes · Sonebhadra</div>
+        <ul>
+          <li>Ran an education centre and led a team of teachers.</li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
 <!-- SKILLS -->
-<section id="skills">
+<section id="skills" style="background: var(--surface);">
   <p class="section-tag">Tech Stack</p>
   <h2 class="section-title">What I Work With</h2>
   <div class="divider"></div>
@@ -430,19 +586,32 @@
         <span class="skill-tag">Flutter</span>
         <span class="skill-tag">Dart</span>
         <span class="skill-tag">Widgets</span>
-        <span class="skill-tag">Custom Painting</span>
+        <span class="skill-tag">Android</span>
+        <span class="skill-tag">iOS</span>
         <span class="skill-tag">Animations</span>
+        <span class="skill-tag">Custom Painting</span>
         <span class="skill-tag">Platform Channels</span>
+        <span class="skill-tag">Localization</span>
+      </div>
+    </div>
+    <div class="skill-card fade-in">
+      <div class="skill-card-icon">💻</div>
+      <h3>Languages</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">Dart</span>
+        <span class="skill-tag">Java</span>
+        <span class="skill-tag">JavaScript</span>
+        <span class="skill-tag">SQL</span>
       </div>
     </div>
     <div class="skill-card fade-in">
       <div class="skill-card-icon">⚙️</div>
       <h3>State Management</h3>
       <div class="skill-tags">
+        <span class="skill-tag">GetX</span>
         <span class="skill-tag">BLoC / Cubit</span>
         <span class="skill-tag">Provider</span>
-        <span class="skill-tag">GetX</span>
-        <span class="skill-tag">setState</span>
+        <span class="skill-tag">Clean Architecture</span>
         <span class="skill-tag">Streams</span>
         <span class="skill-tag">Futures</span>
       </div>
@@ -462,10 +631,11 @@
       <div class="skill-card-icon">🗃️</div>
       <h3>Local Storage</h3>
       <div class="skill-tags">
-        <span class="skill-tag">Floor DB</span>
         <span class="skill-tag">Hive</span>
         <span class="skill-tag">SQLite</span>
+        <span class="skill-tag">Floor DB</span>
         <span class="skill-tag">SharedPreferences</span>
+        <span class="skill-tag">Offline-first</span>
       </div>
     </div>
     <div class="skill-card fade-in">
@@ -476,6 +646,9 @@
         <span class="skill-tag">FCM Push Notifications</span>
         <span class="skill-tag">Firebase Auth</span>
         <span class="skill-tag">Firestore</span>
+        <span class="skill-tag">Firebase Analytics</span>
+        <span class="skill-tag">Mixpanel</span>
+        <span class="skill-tag">PostHog</span>
       </div>
     </div>
     <div class="skill-card fade-in">
@@ -483,9 +656,11 @@
       <h3>Tools & Deployment</h3>
       <div class="skill-tags">
         <span class="skill-tag">Git / GitHub</span>
-        <span class="skill-tag">Play Store Deploy</span>
-        <span class="skill-tag">GitHub Copilot</span>
+        <span class="skill-tag">Google Play Releases</span>
+        <span class="skill-tag">App Store Releases</span>
+        <span class="skill-tag">Figma</span>
         <span class="skill-tag">Postman</span>
+        <span class="skill-tag">GitHub Copilot</span>
         <span class="skill-tag">VS Code</span>
         <span class="skill-tag">Android Studio</span>
       </div>
@@ -496,43 +671,116 @@
 <!-- WORK -->
 <section id="work">
   <p class="section-tag">Projects</p>
-  <h2 class="section-title">Live on Play Store</h2>
+  <h2 class="section-title">Live on Google Play &amp; App Store</h2>
   <div class="divider"></div>
   <div class="projects-grid">
 
-    <!-- Project 1 -->
+    <!-- Aruva -->
     <div class="project-card fade-in">
-      <div class="project-img" style="background:#0e1620;">
-        <img src="https://play-lh.googleusercontent.com/O8PahH00zjDc-XESsAg2xReqFLVdGeo0JhmCbRCksAsvnNkJx5jfF_bZMz1F_J2fCKo=w526-h296" alt="Amarkosh Dictionary" loading="lazy" />
+      <div class="project-img">
+        <div class="project-art art-aruva">
+          <div class="art-icon">🎤</div>
+          <div class="art-name">Aruva</div>
+          <div class="art-sub">Event &amp; Artist Booking</div>
+        </div>
       </div>
       <div class="project-body">
         <div class="project-meta">
-          <span class="project-badge">LIVE · 10K+ Downloads</span>
-          <span class="project-rating">★ 4.5</span>
+          <span class="project-badge">LIVE · Android &amp; iOS</span>
+          <span class="project-rating">Dextrous Infosolutions</span>
         </div>
-        <h3 class="project-title">Amarkosh — Dictionary of India</h3>
+        <h3 class="project-title">Aruva — Event &amp; Artist Booking</h3>
         <p class="project-desc">
-          A comprehensive Hindi, Marathi &amp; English dictionary with 300,000+ words, synonyms, antonyms, word riddles, bookmarks, search history, and dark mode. Supports offline search and multiple Indian languages.
+          A consumer marketplace to discover and book verified artists, venues and event tickets, with favourites, ratings and personalised recommendations.
         </p>
         <div class="project-stack">
           <span class="project-tag">Flutter</span>
-          <span class="project-tag">Dart</span>
-          <span class="project-tag">Floor DB</span>
-          <span class="project-tag">Provider</span>
+          <span class="project-tag">GetX</span>
+          <span class="project-tag">BLoC</span>
+          <span class="project-tag">Clean Architecture</span>
           <span class="project-tag">REST API</span>
-          <span class="project-tag">Dio</span>
         </div>
         <div class="project-links">
-          <a class="proj-link play" href="https://play.google.com/store/apps/details?id=bharat.amarkosh" target="_blank">▶ Play Store</a>
-          <a class="proj-link gh" href="https://github.com/divassahu" target="_blank">GitHub</a>
+          <a class="proj-link play" href="https://play.google.com/store/apps/details?id=com.aruva.user" target="_blank" rel="noopener">▶ Play Store</a>
+          <a class="proj-link store" href="https://apps.apple.com/us/app/aruva-event-artist-booking/id6785401954" target="_blank" rel="noopener">App Store ↗</a>
         </div>
       </div>
     </div>
 
-    <!-- Project 2 -->
+    <!-- Aruva Partner -->
     <div class="project-card fade-in">
-      <div class="project-img" style="background:#0e1620;">
-        <img src="https://play-lh.googleusercontent.com/xRc90t8DXgGFYU2cRQAZDqnVqYTuUA6qOlb5DTRfm6r5RaLCVVVIfH3UoOyR08JVrA=w526-h296" alt="Amarkosh Learn a Language" loading="lazy" />
+      <div class="project-img">
+        <div class="project-art art-partner">
+          <div class="art-icon">🗓️</div>
+          <div class="art-name">Aruva Partner</div>
+          <div class="art-sub">For Artists &amp; Venues</div>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-meta">
+          <span class="project-badge">LIVE · Android &amp; iOS</span>
+          <span class="project-rating">Dextrous Infosolutions</span>
+        </div>
+        <h3 class="project-title">Aruva Partner</h3>
+        <p class="project-desc">
+          The partner app for artists and venues: profile management, booking intake, schedule management and real-time coordination with the Aruva consumer app.
+        </p>
+        <div class="project-stack">
+          <span class="project-tag">Flutter</span>
+          <span class="project-tag">GetX</span>
+          <span class="project-tag">BLoC</span>
+          <span class="project-tag">Scheduling</span>
+          <span class="project-tag">REST API</span>
+        </div>
+        <div class="project-links">
+          <a class="proj-link play" href="https://play.google.com/store/apps/details?id=com.aruva_artist_app" target="_blank" rel="noopener">▶ Play Store</a>
+          <a class="proj-link store" href="https://apps.apple.com/us/app/aruva-partner/id6753170256" target="_blank" rel="noopener">App Store ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Amarkosh Dictionary -->
+    <div class="project-card fade-in">
+      <div class="project-img">
+        <div class="project-art art-amarkosh">
+          <div class="art-icon">📖</div>
+          <div class="art-name">Amarkosh</div>
+          <div class="art-sub">Dictionary of India</div>
+          <img src="https://play-lh.googleusercontent.com/O8PahH00zjDc-XESsAg2xReqFLVdGeo0JhmCbRCksAsvnNkJx5jfF_bZMz1F_J2fCKo=w526-h296" alt="Amarkosh Dictionary" loading="lazy" class="art-photo" onerror="this.remove()" />
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-meta">
+          <span class="project-badge">LIVE · 10K+ Installs · Sole Engineer</span>
+          <span class="project-rating">★ 4.8</span>
+        </div>
+        <h3 class="project-title">Amarkosh — Dictionary of India</h3>
+        <p class="project-desc">
+          A Hindi, Marathi &amp; English dictionary and thesaurus covering 300,000+ words, with senses, examples, synonyms, antonyms, favourites and local persistence for offline use.
+        </p>
+        <div class="project-stack">
+          <span class="project-tag">Flutter</span>
+          <span class="project-tag">Dart</span>
+          <span class="project-tag">Hive / SQLite</span>
+          <span class="project-tag">Offline-first</span>
+          <span class="project-tag">REST API</span>
+          <span class="project-tag">Dio</span>
+        </div>
+        <div class="project-links">
+          <a class="proj-link play" href="https://play.google.com/store/apps/details?id=bharat.amarkosh" target="_blank" rel="noopener">▶ Play Store</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Amarkosh Learn -->
+    <div class="project-card fade-in">
+      <div class="project-img">
+        <div class="project-art art-learn">
+          <div class="art-icon">🗣️</div>
+          <div class="art-name">Amarkosh Learn</div>
+          <div class="art-sub">Learn a Language</div>
+          <img src="https://play-lh.googleusercontent.com/xRc90t8DXgGFYU2cRQAZDqnVqYTuUA6qOlb5DTRfm6r5RaLCVVVIfH3UoOyR08JVrA=w526-h296" alt="Amarkosh Learn a Language" loading="lazy" class="art-photo" onerror="this.remove()" />
+        </div>
       </div>
       <div class="project-body">
         <div class="project-meta">
@@ -541,7 +789,7 @@
         </div>
         <h3 class="project-title">Amarkosh — Learn a Language</h3>
         <p class="project-desc">
-          A tutor-booking platform for learning Indian languages — Hindi, Tamil, Telugu, Marathi, Kannada, Gujarati &amp; more. Features real-time chat, calendar scheduling, lesson management, and in-app notifications.
+          A tutor marketplace for Indian languages and dialects, with tutor discovery, in-app chat, lesson scheduling and dictionary-based word lists.
         </p>
         <div class="project-stack">
           <span class="project-tag">Flutter</span>
@@ -552,8 +800,37 @@
           <span class="project-tag">REST API</span>
         </div>
         <div class="project-links">
-          <a class="proj-link play" href="https://play.google.com/store/apps/details?id=bharat.amarkosh.learn" target="_blank">▶ Play Store</a>
-          <a class="proj-link gh" href="https://github.com/divassahu" target="_blank">GitHub</a>
+          <a class="proj-link play" href="https://play.google.com/store/apps/details?id=bharat.amarkosh.learn" target="_blank" rel="noopener">▶ Play Store</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tabibak -->
+    <div class="project-card fade-in">
+      <div class="project-img">
+        <div class="project-art art-tabibak">
+          <div class="art-icon">🩺</div>
+          <div class="art-name">Tabibak</div>
+          <div class="art-sub">Home Healthcare</div>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-meta">
+          <span class="project-badge">LIVE · Healthcare · Sole Engineer</span>
+        </div>
+        <h3 class="project-title">Tabibak — Home Medical Care</h3>
+        <p class="project-desc">
+          A patient app for home medical care: browse services, book home visits and track appointment history, built on REST-based booking flows.
+        </p>
+        <div class="project-stack">
+          <span class="project-tag">Flutter</span>
+          <span class="project-tag">Dart</span>
+          <span class="project-tag">Firebase</span>
+          <span class="project-tag">Booking Flows</span>
+          <span class="project-tag">REST API</span>
+        </div>
+        <div class="project-links">
+          <a class="proj-link play" href="https://play.google.com/store/apps/details?id=com.tabibak.patient" target="_blank" rel="noopener">▶ Play Store</a>
         </div>
       </div>
     </div>
@@ -567,7 +844,7 @@
   <h2 class="section-title">Contribution Activity</h2>
   <div class="divider" style="margin: 16px auto 48px;"></div>
   <div class="github-card fade-in">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=divassahu&theme=dark&hide_border=true&background=1a2235&stroke=1f2e47&ring=44b8f3&fire=64ffda&currStreakLabel=44b8f3" alt="GitHub streak stats" />
+    <img src="https://streak-stats.demolab.com/?user=divassahu&theme=dark&hide_border=true&background=1a2235&stroke=1f2e47&ring=44b8f3&fire=64ffda&currStreakLabel=44b8f3" alt="GitHub streak stats" />
     <br />
     <img src="https://github-readme-stats.vercel.app/api?username=divassahu&show_icons=true&theme=dark&hide_border=true&bg_color=1a2235&icon_color=44b8f3&title_color=64ffda" alt="GitHub stats" style="margin-top:16px;" />
     <br />
@@ -584,11 +861,11 @@
     <h2 class="section-title">Let's Work Together</h2>
     <div class="divider" style="margin: 16px auto 48px;"></div>
     <p class="section-sub">
-      I'm actively looking for Flutter developer roles and open to immediate joining. Whether you have a full-time role or a freelance project — reach out!
+      I'm open to Flutter developer roles in Noida, NCR, remote or with relocation, and can join immediately. Whether it's a full-time role or a freelance project, reach out!
     </p>
     <a class="btn-primary" href="mailto:divassahu@gmail.com">Say Hello 👋</a>
     <div class="contact-links">
-      <a class="contact-pill" href="https://www.linkedin.com/in/divas-kumar-sahu-b0180668/" target="_blank">
+      <a class="contact-pill" href="https://www.linkedin.com/in/divassahu/" target="_blank" rel="noopener">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.35-1.85 3.59 0 4.25 2.36 4.25 5.43v6.31zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46C23.21 24 24 23.23 24 22.28V1.72C24 .77 23.21 0 22.23 0z"/></svg>
         LinkedIn
       </a>
@@ -606,12 +883,12 @@
 
 <!-- FOOTER -->
 <footer>
-  <p>Designed &amp; Built by <strong>Divas Kumar Sahu</strong> · Flutter Developer · Pune, India</p>
+  <p>Designed &amp; Built by <strong>Divas Kumar Sahu</strong> · Flutter Developer · Noida, India · © <span id="year">2026</span></p>
 </footer>
 
 <script>
   // Typewriter effect
-  const roles = ['Flutter Developer', 'Dart Enthusiast', 'Mobile App Builder', 'Open to Work'];
+  const roles = ['Flutter Developer', 'Android & iOS Engineer', 'Mobile App Builder', 'Open to Work'];
   let ri = 0, ci = 0, del = false;
   const el = document.getElementById('typewriter');
   function type() {
@@ -622,6 +899,22 @@
     setTimeout(type, del ? 60 : 100);
   }
   type();
+
+  // Mobile menu
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', () => {
+    const open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open);
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', false);
+    navToggle.textContent = '☰';
+  }));
+
+  document.getElementById('year').textContent = new Date().getFullYear();
 
   // Fade-in observer
   const obs = new IntersectionObserver(entries => {
